@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="designGROOVE.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./app-icon-192.png">
+  <link rel="apple-touch-icon" href="./app-icon-180.png">
+  <link rel="stylesheet" href="./preloader.css">
+  <meta name="description" content="Creative direction that aligns the idea, visual language and execution of a project.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="designGROOVE.">
+  <meta property="og:title" content="Creative Direction | designGROOVE.">
+  <meta property="og:description" content="Creative direction that aligns the idea, visual language and execution of a project.">
+  <meta property="og:image" content="./app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Creative Direction | designGROOVE.">
+  <meta name="twitter:description" content="Creative direction that aligns the idea, visual language and execution of a project.">
+  <meta name="twitter:image" content="./app-icon-512.png">
+  <title>Creative Direction | designGROOVE.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="service-detail.css">
+  <link rel="stylesheet" href="./cursor.css">
+  <script src="./preloader.js" defer></script>
+  <script src="service-detail.js" defer></script>
+  <script src="./pwa.js" defer></script>
+  <script src="./cursor.js" defer></script>
+</head>
+<body>
+  <div class="designgroove-preloader" id="designgroovePreloader" aria-hidden="true" style="display:none">
+    <div class="designgroove-preloader__glow"></div>
+    <div class="designgroove-preloader__particles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="designgroove-preloader__content">
+      <div class="designgroove-preloader__wordmark" aria-label="designGROOVE.">
+        <span class="designgroove-preloader__line designgroove-preloader__line--design" aria-hidden="true"><span class="designgroove-preloader__char">d</span><span class="designgroove-preloader__char">e</span><span class="designgroove-preloader__char">s</span><span class="designgroove-preloader__char">i</span><span class="designgroove-preloader__char">g</span><span class="designgroove-preloader__char">n</span></span>
+        <span class="designgroove-preloader__line designgroove-preloader__line--groove" aria-hidden="true"><span class="designgroove-preloader__char">G</span><span class="designgroove-preloader__char">R</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char">V</span><span class="designgroove-preloader__char">E</span><span class="designgroove-preloader__char designgroove-preloader__dot">.</span></span>
+      </div>
+      <p class="designgroove-preloader__tagline">CRAFTING DIGITAL EXCELLENCE</p>
+      <div class="designgroove-preloader__progress">
+        <div class="designgroove-preloader__readout"><span class="designgroove-preloader__status">PREPARING YOUR EXPERIENCE</span><span class="designgroove-preloader__percentage" id="designgroovePreloaderPercent">0%</span></div>
+        <div class="designgroove-preloader__track" aria-hidden="true"><span class="designgroove-preloader__fill" id="designgroovePreloaderFill"></span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var preloader = document.getElementById("designgroovePreloader");
+      var stylesheetLoaded = Array.from(document.styleSheets).some(function (stylesheet) {
+        return stylesheet.href && stylesheet.href.endsWith("/preloader.css");
+      });
+      if (!preloader || !stylesheetLoaded) return;
+      root.classList.add("designgroove-preloader-pending");
+      preloader.style.removeProperty("display");
+      window.__DESIGNGROOVE_PRELOADER_FALLBACK = window.setTimeout(function () {
+        root.classList.remove("designgroove-preloader-pending", "designgroove-preloader-leaving");
+        root.classList.add("designgroove-preloader-complete");
+        preloader.style.display = "none";
+        window.dispatchEvent(new Event("designgroove:preloaderhidden"));
+      }, 6500);
+    })();
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-nav">
+    <a class="detail-logo" href="./INDEX.HTML#home" aria-label="designGROOVE. home">designGROOVE.</a>
+    <nav class="detail-nav-links" aria-label="Main navigation">
+      <a href="./INDEX.HTML#about">About</a><a href="./INDEX.HTML#services">Services</a><a href="./INDEX.HTML#work">Works</a>
+      <a class="nav-contact" href="./INDEX.HTML#contact">LET'S TALK <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="detail-hero">
+      <div class="detail-copy">
+        <div class="eyebrow">06 / Creative Direction</div>
+        <h1 class="detail-title">One idea.<br>A world of <em>possibility.</em></h1>
+        <p class="detail-lede">Creative direction gives a project its point of view. It connects the central idea to a visual language and keeps every expression working toward the same intention.</p>
+        <div class="hero-actions"><a class="button-primary" href="./INDEX.HTML#contact">CONTACT ME <span aria-hidden="true">↗</span></a><a class="button-secondary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">LET'S TALK ON WHATSAPP</a></div>
+        <div class="hero-note">IDEA · COHESION · EXECUTION</div>
+      </div>
+      <div class="artwork art-direction" role="img" aria-label="Creative direction moodboard combining a blue concept panel, typographic reference and soft color studies">
+        <div class="direction-board">
+          <div class="direction-tile"><strong>IDEA<br>INTO<br>FORM.</strong></div>
+          <div class="direction-tile">Point of view</div>
+          <div class="direction-tile">Visual rhythm</div>
+        </div>
+        <div class="art-caption"><span>Direction & mood study</span><span>06 — 06</span></div>
+      </div>
+    </section>
+    <section class="detail-section detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">What I offer</div><h2 class="section-title">A strong idea,<br><em>clearly expressed.</em></h2></div><p class="section-intro">Creative direction brings strategy and craft together so that each part of a project feels intentional and connected.</p></div>
+      <div class="offer-grid">
+        <article class="offer-card"><span class="offer-index">01 / CONCEPT</span><h3>Creative concept</h3><p>Find the central thought and translate it into an engaging, ownable direction.</p></article>
+        <article class="offer-card"><span class="offer-index">02 / LANGUAGE</span><h3>Visual narrative</h3><p>Define the tone, references and visual principles that shape the project's expression.</p></article>
+        <article class="offer-card"><span class="offer-index">03 / ALIGNMENT</span><h3>Art & design guidance</h3><p>Keep decisions and deliverables aligned from early exploration through final review.</p></article>
+      </div>
+    </section>
+    <section class="detail-section workflow detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">My creative approach</div><h2 class="section-title">Align the vision.<br><em>Guide the craft.</em></h2></div><p class="section-intro">A clear direction helps teams make confident choices and gives the work a consistent point of view.</p></div>
+      <div class="workflow-grid">
+        <article class="workflow-step"><span class="workflow-number">01</span><h3>Listen</h3><p>Understand the context, ambition, audience and practical realities of the project.</p></article>
+        <article class="workflow-step"><span class="workflow-number">02</span><h3>Frame</h3><p>Define the creative challenge and establish the idea that will guide the work.</p></article>
+        <article class="workflow-step"><span class="workflow-number">03</span><h3>Direct</h3><p>Set visual principles and guide the design decisions through each stage.</p></article>
+        <article class="workflow-step"><span class="workflow-number">04</span><h3>Align</h3><p>Review the final expression against the intent and bring the pieces together.</p></article>
+      </div>
+    </section>
+    <section class="detail-section showcase-section detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">Direction in practice</div><h2 class="section-title">A point of view<br>that <em>travels.</em></h2></div><p class="section-intro">The idea becomes stronger when it can guide different expressions without losing its essence.</p></div>
+      <div class="showcase-grid">
+        <article class="showcase-card"><span>Focus</span><div><h3>Start with one clear thought.</h3><p>A concise concept gives the project a useful creative north star.</p></div></article>
+        <article class="showcase-card"><span>Expression</span><div><h3>Make the tone tangible.</h3><p>References, imagery and type establish a shared visual vocabulary.</p></div></article>
+        <article class="showcase-card"><span>Alignment</span><div><h3>Keep every part connected.</h3><p>Consistent guidance helps individual outputs feel like one considered whole.</p></div></article>
+      </div>
+    </section>
+    <section class="contact-band detail-reveal" id="contact">
+      <div><div class="section-eyebrow">Let's shape the direction</div><h2>Bring the idea to life.</h2><p>Tell me about the project, the challenge and the feeling you want it to leave behind.</p></div>
+      <div class="contact-actions"><a class="button-primary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">WHATSAPP / +91 75101 33631</a><a class="button-secondary" href="./INDEX.HTML#services">BACK TO SERVICES</a></div>
+    </section>
+  </main>
+  <footer class="detail-footer"><a href="./INDEX.HTML#home">designGROOVE. — Creative Portfolio</a><span>© <span data-current-year></span> designGROOVE. Studio</span><a href="./INDEX.HTML#services">Back to Services ↑</a></footer>
+</body>
+</html>

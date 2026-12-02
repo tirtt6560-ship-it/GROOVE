@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="designGROOVE.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./app-icon-192.png">
+  <link rel="apple-touch-icon" href="./app-icon-180.png">
+  <link rel="stylesheet" href="./preloader.css">
+  <meta name="description" content="Graphic design for clear, considered communication across print and digital touchpoints.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="designGROOVE.">
+  <meta property="og:title" content="Graphic Design | designGROOVE.">
+  <meta property="og:description" content="Graphic design for clear, considered communication across print and digital touchpoints.">
+  <meta property="og:image" content="./app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Graphic Design | designGROOVE.">
+  <meta name="twitter:description" content="Graphic design for clear, considered communication across print and digital touchpoints.">
+  <meta name="twitter:image" content="./app-icon-512.png">
+  <title>Graphic Design | designGROOVE.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="service-detail.css">
+  <link rel="stylesheet" href="./cursor.css">
+  <script src="./preloader.js" defer></script>
+  <script src="service-detail.js" defer></script>
+  <script src="./pwa.js" defer></script>
+  <script src="./cursor.js" defer></script>
+</head>
+<body>
+  <div class="designgroove-preloader" id="designgroovePreloader" aria-hidden="true" style="display:none">
+    <div class="designgroove-preloader__glow"></div>
+    <div class="designgroove-preloader__particles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="designgroove-preloader__content">
+      <div class="designgroove-preloader__wordmark" aria-label="designGROOVE.">
+        <span class="designgroove-preloader__line designgroove-preloader__line--design" aria-hidden="true"><span class="designgroove-preloader__char">d</span><span class="designgroove-preloader__char">e</span><span class="designgroove-preloader__char">s</span><span class="designgroove-preloader__char">i</span><span class="designgroove-preloader__char">g</span><span class="designgroove-preloader__char">n</span></span>
+        <span class="designgroove-preloader__line designgroove-preloader__line--groove" aria-hidden="true"><span class="designgroove-preloader__char">G</span><span class="designgroove-preloader__char">R</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char">V</span><span class="designgroove-preloader__char">E</span><span class="designgroove-preloader__char designgroove-preloader__dot">.</span></span>
+      </div>
+      <p class="designgroove-preloader__tagline">CRAFTING DIGITAL EXCELLENCE</p>
+      <div class="designgroove-preloader__progress">
+        <div class="designgroove-preloader__readout"><span class="designgroove-preloader__status">PREPARING YOUR EXPERIENCE</span><span class="designgroove-preloader__percentage" id="designgroovePreloaderPercent">0%</span></div>
+        <div class="designgroove-preloader__track" aria-hidden="true"><span class="designgroove-preloader__fill" id="designgroovePreloaderFill"></span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var preloader = document.getElementById("designgroovePreloader");
+      var stylesheetLoaded = Array.from(document.styleSheets).some(function (stylesheet) {
+        return stylesheet.href && stylesheet.href.endsWith("/preloader.css");
+      });
+      if (!preloader || !stylesheetLoaded) return;
+      root.classList.add("designgroove-preloader-pending");
+      preloader.style.removeProperty("display");
+      window.__DESIGNGROOVE_PRELOADER_FALLBACK = window.setTimeout(function () {
+        root.classList.remove("designgroove-preloader-pending", "designgroove-preloader-leaving");
+        root.classList.add("designgroove-preloader-complete");
+        preloader.style.display = "none";
+        window.dispatchEvent(new Event("designgroove:preloaderhidden"));
+      }, 6500);
+    })();
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-nav">
+    <a class="detail-logo" href="./INDEX.HTML#home" aria-label="designGROOVE. home">designGROOVE.</a>
+    <nav class="detail-nav-links" aria-label="Main navigation">
+      <a href="./INDEX.HTML#about">About</a>
+      <a href="./INDEX.HTML#services">Services</a>
+      <a href="./INDEX.HTML#work">Works</a>
+      <a class="nav-contact" href="./INDEX.HTML#contact">LET'S TALK <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="detail-hero">
+      <div class="detail-copy">
+        <div class="eyebrow">01 / Graphic Design</div>
+        <h1 class="detail-title">Make every<br>visual <em>count.</em></h1>
+        <p class="detail-lede">Graphic design that gives ideas a clear voice. Thoughtful composition, typography and color turn information into visual communication people can understand and remember.</p>
+        <div class="hero-actions">
+          <a class="button-primary" href="./INDEX.HTML#contact">CONTACT ME <span aria-hidden="true">↗</span></a>
+          <a class="button-secondary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">LET'S TALK ON WHATSAPP</a>
+        </div>
+        <div class="hero-note">PRINT · DIGITAL · CAMPAIGN</div>
+      </div>
+      <div class="artwork art-graphic" role="img" aria-label="Graphic design composition showing expressive type, geometric shapes and a restrained blue palette">
+        <div class="poster">
+          <div class="poster-kicker">IDEAS, MADE VISIBLE</div>
+          <div class="poster-word">FORM<br>MEETS<br>FEELING.</div>
+          <div class="poster-rule"></div>
+          <div class="poster-foot"><span>VISUAL STUDY 01</span><span>designGROOVE. / DESIGN</span></div>
+        </div>
+        <div class="art-caption"><span>Composition study</span><span>01 — 06</span></div>
+      </div>
+    </section>
+    <section class="detail-section detail-reveal">
+      <div class="section-heading">
+        <div><div class="section-eyebrow">What I offer</div><h2 class="section-title">Design with a<br><em>clear point of view.</em></h2></div>
+        <p class="section-intro">Each piece is shaped around its audience and purpose, with a coherent visual language from the first impression to the final detail.</p>
+      </div>
+      <div class="offer-grid">
+        <article class="offer-card"><span class="offer-index">01 / CAMPAIGNS</span><h3>Campaign graphics</h3><p>Coordinated visuals for launches, promotions and communications across the formats you need.</p></article>
+        <article class="offer-card"><span class="offer-index">02 / EDITORIAL</span><h3>Layout & composition</h3><p>Clear hierarchy and considered typography for posters, presentations and editorial-style content.</p></article>
+        <article class="offer-card"><span class="offer-index">03 / DIGITAL</span><h3>Social & digital assets</h3><p>Distinctive, platform-ready graphics that stay consistent with your brand and message.</p></article>
+      </div>
+    </section>
+    <section class="detail-section workflow detail-reveal">
+      <div class="section-heading">
+        <div><div class="section-eyebrow">My creative approach</div><h2 class="section-title">From brief<br>to <em>visual clarity.</em></h2></div>
+        <p class="section-intro">A collaborative process keeps the design purposeful, polished and practical to use.</p>
+      </div>
+      <div class="workflow-grid">
+        <article class="workflow-step"><span class="workflow-number">01</span><h3>Understand</h3><p>Align on the message, audience, use cases and essential constraints.</p></article>
+        <article class="workflow-step"><span class="workflow-number">02</span><h3>Explore</h3><p>Develop a visual direction through references, type and composition.</p></article>
+        <article class="workflow-step"><span class="workflow-number">03</span><h3>Design</h3><p>Build the chosen direction into a clear, cohesive set of graphics.</p></article>
+        <article class="workflow-step"><span class="workflow-number">04</span><h3>Deliver</h3><p>Refine the details and prepare final files for their intended formats.</p></article>
+      </div>
+    </section>
+    <section class="detail-section showcase-section detail-reveal">
+      <div class="section-heading">
+        <div><div class="section-eyebrow">Visual language</div><h2 class="section-title">A system that<br><em>holds together.</em></h2></div>
+        <p class="section-intro">A graphic design practice balances expressive moments with a reliable underlying system.</p>
+      </div>
+      <div class="showcase-grid">
+        <article class="showcase-card"><span>Typography</span><div><h3>Lead with the message.</h3><p>Scale, spacing and contrast guide the eye through the content.</p></div></article>
+        <article class="showcase-card"><span>Composition</span><div><h3>Give every element a role.</h3><p>Strong layouts create rhythm while leaving room for the idea to breathe.</p></div></article>
+        <article class="showcase-card"><span>Consistency</span><div><h3>Recognizable at every size.</h3><p>Flexible rules help the design feel connected across its applications.</p></div></article>
+      </div>
+    </section>
+    <section class="contact-band detail-reveal" id="contact">
+      <div><div class="section-eyebrow">Have a brief in mind?</div><h2>Let's make it visible.</h2><p>Tell me what you're working on and we can shape the right visual direction together.</p></div>
+      <div class="contact-actions"><a class="button-primary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">WHATSAPP / +91 75101 33631</a><a class="button-secondary" href="./INDEX.HTML#services">BACK TO SERVICES</a></div>
+    </section>
+  </main>
+  <footer class="detail-footer"><a href="./INDEX.HTML#home">designGROOVE. — Creative Portfolio</a><span>© <span data-current-year></span> designGROOVE. Studio</span><a href="./INDEX.HTML#services">Back to Services ↑</a></footer>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#050505">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="designGROOVE.">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/png" sizes="192x192" href="./app-icon-192.png">
+  <link rel="apple-touch-icon" href="./app-icon-180.png">
+  <link rel="stylesheet" href="./preloader.css">
+  <meta name="description" content="Digital experiences that bring useful flows, clear interfaces and thoughtful details together.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="designGROOVE.">
+  <meta property="og:title" content="Digital Experiences | designGROOVE.">
+  <meta property="og:description" content="Digital experiences that bring useful flows, clear interfaces and thoughtful details together.">
+  <meta property="og:image" content="./app-icon-512.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Digital Experiences | designGROOVE.">
+  <meta name="twitter:description" content="Digital experiences that bring useful flows, clear interfaces and thoughtful details together.">
+  <meta name="twitter:image" content="./app-icon-512.png">
+  <title>Digital Experiences | designGROOVE.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="service-detail.css">
+  <link rel="stylesheet" href="./cursor.css">
+  <script src="./preloader.js" defer></script>
+  <script src="service-detail.js" defer></script>
+  <script src="./pwa.js" defer></script>
+  <script src="./cursor.js" defer></script>
+</head>
+<body>
+  <div class="designgroove-preloader" id="designgroovePreloader" aria-hidden="true" style="display:none">
+    <div class="designgroove-preloader__glow"></div>
+    <div class="designgroove-preloader__particles"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="designgroove-preloader__content">
+      <div class="designgroove-preloader__wordmark" aria-label="designGROOVE.">
+        <span class="designgroove-preloader__line designgroove-preloader__line--design" aria-hidden="true"><span class="designgroove-preloader__char">d</span><span class="designgroove-preloader__char">e</span><span class="designgroove-preloader__char">s</span><span class="designgroove-preloader__char">i</span><span class="designgroove-preloader__char">g</span><span class="designgroove-preloader__char">n</span></span>
+        <span class="designgroove-preloader__line designgroove-preloader__line--groove" aria-hidden="true"><span class="designgroove-preloader__char">G</span><span class="designgroove-preloader__char">R</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char designgroove-preloader__accent">O</span><span class="designgroove-preloader__char">V</span><span class="designgroove-preloader__char">E</span><span class="designgroove-preloader__char designgroove-preloader__dot">.</span></span>
+      </div>
+      <p class="designgroove-preloader__tagline">CRAFTING DIGITAL EXCELLENCE</p>
+      <div class="designgroove-preloader__progress">
+        <div class="designgroove-preloader__readout"><span class="designgroove-preloader__status">PREPARING YOUR EXPERIENCE</span><span class="designgroove-preloader__percentage" id="designgroovePreloaderPercent">0%</span></div>
+        <div class="designgroove-preloader__track" aria-hidden="true"><span class="designgroove-preloader__fill" id="designgroovePreloaderFill"></span></div>
+      </div>
+    </div>
+  </div>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var preloader = document.getElementById("designgroovePreloader");
+      var stylesheetLoaded = Array.from(document.styleSheets).some(function (stylesheet) {
+        return stylesheet.href && stylesheet.href.endsWith("/preloader.css");
+      });
+      if (!preloader || !stylesheetLoaded) return;
+      root.classList.add("designgroove-preloader-pending");
+      preloader.style.removeProperty("display");
+      window.__DESIGNGROOVE_PRELOADER_FALLBACK = window.setTimeout(function () {
+        root.classList.remove("designgroove-preloader-pending", "designgroove-preloader-leaving");
+        root.classList.add("designgroove-preloader-complete");
+        preloader.style.display = "none";
+        window.dispatchEvent(new Event("designgroove:preloaderhidden"));
+      }, 6500);
+    })();
+  </script>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-nav">
+    <a class="detail-logo" href="./INDEX.HTML#home" aria-label="designGROOVE. home">designGROOVE.</a>
+    <nav class="detail-nav-links" aria-label="Main navigation">
+      <a href="./INDEX.HTML#about">About</a><a href="./INDEX.HTML#services">Services</a><a href="./INDEX.HTML#work">Works</a>
+      <a class="nav-contact" href="./INDEX.HTML#contact">LET'S TALK <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="detail-hero">
+      <div class="detail-copy">
+        <div class="eyebrow">05 / Digital Experiences</div>
+        <h1 class="detail-title">Make digital<br>feel <em>effortless.</em></h1>
+        <p class="detail-lede">The best digital experiences make complex things feel simple. I bring structure, interface and interaction together to help people move through digital products with confidence.</p>
+        <div class="hero-actions"><a class="button-primary" href="./INDEX.HTML#contact">CONTACT ME <span aria-hidden="true">↗</span></a><a class="button-secondary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">LET'S TALK ON WHATSAPP</a></div>
+        <div class="hero-note">PEOPLE · PRODUCT · INTERACTION</div>
+      </div>
+      <div class="artwork art-digital" role="img" aria-label="Digital product interface composition displayed across a desktop panel and mobile screen">
+        <div class="device-scene">
+          <div class="device-panel"><div class="device-panel-head"><span>OVERVIEW</span><span>•••</span></div><div class="device-panel-title">A clearer way<br>to get things done.</div><div class="device-bars"><i></i><i></i><i></i></div></div>
+          <div class="device-phone"><div class="phone-screen"><i></i><i></i><b></b><i></i></div></div>
+        </div>
+        <div class="art-caption"><span>Connected interface study</span><span>05 — 06</span></div>
+      </div>
+    </section>
+    <section class="detail-section detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">What I offer</div><h2 class="section-title">Useful journeys.<br><em>Thoughtful details.</em></h2></div><p class="section-intro">A digital product should be easy to navigate, comfortable to use and coherent across the moments that matter.</p></div>
+      <div class="offer-grid">
+        <article class="offer-card"><span class="offer-index">01 / JOURNEYS</span><h3>Experience flows</h3><p>Map important tasks into simple, understandable steps for the people using the product.</p></article>
+        <article class="offer-card"><span class="offer-index">02 / INTERFACE</span><h3>UI & interaction</h3><p>Design clear screens, useful states and consistent components that support the task at hand.</p></article>
+        <article class="offer-card"><span class="offer-index">03 / SYSTEMS</span><h3>Responsive design systems</h3><p>Create adaptable patterns that help digital experiences remain consistent as they grow.</p></article>
+      </div>
+    </section>
+    <section class="detail-section workflow detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">My creative approach</div><h2 class="section-title">Start with people.<br><em>Design the whole.</em></h2></div><p class="section-intro">Every detail sits within a larger journey. The workflow keeps user needs and product goals connected.</p></div>
+      <div class="workflow-grid">
+        <article class="workflow-step"><span class="workflow-number">01</span><h3>Understand</h3><p>Learn about the people, product goals and tasks the experience should support.</p></article>
+        <article class="workflow-step"><span class="workflow-number">02</span><h3>Map</h3><p>Clarify the journey, content and key decisions across the product.</p></article>
+        <article class="workflow-step"><span class="workflow-number">03</span><h3>Prototype</h3><p>Explore screen structures, interactions and responsive interface patterns.</p></article>
+        <article class="workflow-step"><span class="workflow-number">04</span><h3>Improve</h3><p>Review the experience, refine friction points and document the system.</p></article>
+      </div>
+    </section>
+    <section class="detail-section showcase-section detail-reveal">
+      <div class="section-heading"><div><div class="section-eyebrow">A connected experience</div><h2 class="section-title">Coherent across<br><em>every screen.</em></h2></div><p class="section-intro">From the first interaction to the last confirmation, a good experience gives people confidence in what to do next.</p></div>
+      <div class="showcase-grid">
+        <article class="showcase-card"><span>Clarity</span><div><h3>Make the important obvious.</h3><p>Clear language and hierarchy reduce guesswork at each step.</p></div></article>
+        <article class="showcase-card"><span>Feedback</span><div><h3>Show what is happening.</h3><p>Useful system feedback helps people understand progress and outcomes.</p></div></article>
+        <article class="showcase-card"><span>Continuity</span><div><h3>Design for the full journey.</h3><p>Patterns stay consistent while adapting to different screens and contexts.</p></div></article>
+      </div>
+    </section>
+    <section class="contact-band detail-reveal" id="contact">
+      <div><div class="section-eyebrow">Have a digital product in mind?</div><h2>Let's make it simpler.</h2><p>Let's talk about the people you want to serve and the experience they deserve.</p></div>
+      <div class="contact-actions"><a class="button-primary" href="https://wa.me/917510133631" target="_blank" rel="noopener noreferrer">WHATSAPP / +91 75101 33631</a><a class="button-secondary" href="./INDEX.HTML#services">BACK TO SERVICES</a></div>
+    </section>
+  </main>
+  <footer class="detail-footer"><a href="./INDEX.HTML#home">designGROOVE. — Creative Portfolio</a><span>© <span data-current-year></span> designGROOVE. Studio</span><a href="./INDEX.HTML#services">Back to Services ↑</a></footer>
+</body>
+</html>
